@@ -23,6 +23,7 @@ Awesome list of websites that can be used as answers, contributions welcome!
 - https://dontkillmyapp.com - Which Android phone brands kill background apps?
 - https://shoulditbeameeting.com - Should it be a meeting?
 - http://sscce.org - Short, Self Contained, Correct (Compilable), Example
+- https://shouldiblamecaching.com/ - It's not working! Should I blame caching?
 - https://conventionalcomments.org - Comments that are easy to grok and grep
 - https://nomeatproxy.com - Don't just relay AI output without thinking
 - https://react-file-structure.surge.sh/ - How to structure files in a React project
