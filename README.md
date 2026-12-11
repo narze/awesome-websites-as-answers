@@ -4,6 +4,7 @@ Awesome list of websites that can be used as answers, contributions welcome!
 
 - https://dontasktoask.com - Don't ask to ask, just ask
 - https://nohello.net - Please don't say just hello in chat
+- https://thinkbeforeyouping.me/ - Think before you ping
 - https://modalzmodalzmodalz.com - We use too many modals
 - https://outlinenone.com - Don't do it
 - https://0.30000000000000004.com - Why `0.1 + 0.2 != 0.3` (floating-point math)
@@ -23,6 +24,9 @@ Awesome list of websites that can be used as answers, contributions welcome!
 - https://shoulditbeameeting.com - Should it be a meeting?
 - http://sscce.org - Short, Self Contained, Correct (Compilable), Example
 - https://shouldiblamecaching.com/ - It's not working! Should I blame caching?
+- https://conventionalcomments.org - Comments that are easy to grok and grep
+- https://nomeatproxy.com - Don't just relay AI output without thinking
+- https://react-file-structure.surge.sh/ - How to structure files in a React project
 
 ## Criteria
 
